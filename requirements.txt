@@ -1,0 +1,16 @@
+# TensorFlow and Keras (compatible with both Keras 2 and Keras 3)
+tensorflow>=2.15.0,<2.18.0
+tensorflow-datasets>=4.9.0
+numpy>=1.24.0,<2.0.0
+matplotlib>=3.8.0
+Pillow>=10.0.0
+tensorflowjs>=4.14.0
+
+# Jupyter (optional - for local development)
+jupyter>=1.0.0
+ipykernel>=6.27.0
+
+# Note: This project is compatible with:
+# - TensorFlow 2.15.x (Keras 2)
+# - TensorFlow 2.16.x+ (Keras 3)
+# The notebook has been tested with both versions
